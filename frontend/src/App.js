@@ -5,6 +5,7 @@ import { Toaster } from './components/ui/sonner';
 import './App.css';
 
 import LoginPage from './pages/LoginPage';
+import HomePage from './pages/HomePage';
 import PatientDashboard from './pages/PatientDashboard';
 import DoctorDashboard from './pages/DoctorDashboard';
 import LabDashboard from './pages/LabDashboard';
