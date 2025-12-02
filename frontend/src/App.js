@@ -39,20 +39,8 @@ const DashboardRouter = () => {
 
   if (!user) return <Navigate to="/login" />;
 
-  switch (user.role) {
-    case 'patient':
-      return <PatientDashboard />;
-    case 'doctor':
-      return <DoctorDashboard />;
-    case 'lab':
-      return <LabDashboard />;
-    case 'ambulance':
-      return <AmbulanceDashboard />;
-    case 'admin':
-      return <AdminDashboard />;
-    default:
-      return <Navigate to="/login" />;
-  }
+  // Default to HomePage after login
+  return <HomePage />;
 };
 
 function App() {
