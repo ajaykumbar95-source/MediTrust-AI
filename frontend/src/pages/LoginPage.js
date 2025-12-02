@@ -42,8 +42,14 @@ const LoginPage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-teal-50 to-white flex items-center justify-center p-4">
-      <Card className="w-full max-w-md p-8 bg-white shadow-lg">
+    <div className="min-h-screen relative flex items-center justify-center p-4 overflow-hidden" style={{ background: 'linear-gradient(135deg, #f0fdfa 0%, #e0f2fe 50%, #f8fafc 100%)' }}>
+      {/* Animated backgrounds */}
+      <GridBackground />
+      <GradientOrbs />
+      <AnimatedBackground />
+      
+      {/* Main content */}
+      <Card className="w-full max-w-md p-8 glass-card relative z-10 hover-lift">
         <div className="flex items-center justify-center mb-6">
           <Activity className="w-10 h-10 text-teal-700 mr-3" />
           <h1 className="text-3xl font-bold text-slate-900" style={{ fontFamily: 'Manrope, sans-serif' }}>
