@@ -208,7 +208,7 @@ const PatientDashboard = () => {
         {/* AI Chat Tab */}
         {activeTab === 'chat' && (
           <div className="grid grid-cols-1 md:grid-cols-8 gap-6">
-            <Card className="md:col-span-5 p-6" data-testid="chat-container">
+            <Card className="md:col-span-5 p-6 glass-card hover-lift relative z-10" data-testid="chat-container">
               <h2 className="text-2xl font-semibold mb-4" style={{ fontFamily: 'Manrope, sans-serif' }}>
                 AI Health Assistant
               </h2>
