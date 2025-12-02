@@ -114,7 +114,7 @@ const AmbulanceDashboard = () => {
         </div>
 
         {activeTab === 'emergency' && (
-          <Card className="p-6 max-w-2xl mx-auto">
+          <Card className="p-6 max-w-2xl mx-auto glass-card hover-lift relative z-10">
             <h3 className="text-2xl font-semibold mb-6 flex items-center">
               <Ambulance className="w-6 h-6 mr-2 text-red-600" />
               Emergency Patient Scan
@@ -180,7 +180,7 @@ const AmbulanceDashboard = () => {
         )}
 
         {activeTab === 'blood-bank' && (
-          <Card className="p-6">
+          <Card className="p-6 glass-card hover-lift relative z-10">
             <h3 className="text-2xl font-semibold mb-6">Emergency Blood Bank Search</h3>
             <div className="flex gap-2 mb-6">
               <Input

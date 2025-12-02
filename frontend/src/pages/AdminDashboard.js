@@ -95,7 +95,7 @@ const AdminDashboard = () => {
           ))}
         </div>
 
-        <Card className="p-6">
+        <Card className="p-6 glass-card hover-lift relative z-10">
           <div className="flex justify-between items-center mb-6">
             <h3 className="text-2xl font-semibold">
               {activeTab === 'users' ? 'System Users' : 'Audit Logs'}

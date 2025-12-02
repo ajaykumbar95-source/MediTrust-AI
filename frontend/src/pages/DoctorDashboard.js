@@ -166,7 +166,7 @@ const DoctorDashboard = () => {
         {/* Reports Tab */}
         {activeTab === 'reports' && (
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-            <Card className="lg:col-span-1 p-6">
+            <Card className="lg:col-span-1 p-6 glass-card hover-lift relative z-10">
               <h3 className="font-semibold mb-4">Incoming Reports</h3>
               <div className="space-y-2">
                 {sharedReports.length === 0 && <p className="text-sm text-slate-500">No reports</p>}
@@ -196,7 +196,7 @@ const DoctorDashboard = () => {
               </div>
             </Card>
             
-            <Card className="lg:col-span-2 p-6">
+            <Card className="lg:col-span-2 p-6 glass-card hover-lift relative z-10">
               {selectedReport ? (
                 <div data-testid="report-detail">
                   <h3 className="text-2xl font-semibold mb-4">Patient Report</h3>
@@ -248,7 +248,7 @@ const DoctorDashboard = () => {
 
         {/* QR Verify Tab */}
         {activeTab === 'qr-verify' && (
-          <Card className="p-6 max-w-2xl mx-auto">
+          <Card className="p-6 max-w-2xl mx-auto glass-card hover-lift relative z-10">
             <h3 className="text-2xl font-semibold mb-6">Verify Patient QR Code</h3>
             {!qrScannerActive && !verifiedReport && (
               <Button
@@ -293,7 +293,7 @@ const DoctorDashboard = () => {
         {/* Lab Tab */}
         {activeTab === 'lab' && (
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-            <Card className="p-6">
+            <Card className="p-6 glass-card hover-lift relative z-10">
               <h3 className="text-2xl font-semibold mb-6">Create Lab Request</h3>
               <div className="space-y-4">
                 <div>
@@ -334,7 +334,7 @@ const DoctorDashboard = () => {
               )}
             </Card>
             
-            <Card className="p-6">
+            <Card className="p-6 glass-card hover-lift relative z-10">
               <h3 className="text-2xl font-semibold mb-6">My Lab Requests</h3>
               <div className="space-y-3">
                 {labRequests.length === 0 && <p className="text-sm text-slate-500">No lab requests</p>}
@@ -360,7 +360,7 @@ const DoctorDashboard = () => {
 
         {/* Prescriptions Tab */}
         {activeTab === 'prescriptions' && (
-          <Card className="p-6 max-w-3xl mx-auto">
+          <Card className="p-6 max-w-3xl mx-auto glass-card hover-lift relative z-10">
             <h3 className="text-2xl font-semibold mb-6">Create Prescription</h3>
             <div className="space-y-4">
               <div>

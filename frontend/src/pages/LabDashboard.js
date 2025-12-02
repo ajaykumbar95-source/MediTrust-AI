@@ -89,7 +89,7 @@ const LabDashboard = () => {
 
       <div className="max-w-7xl mx-auto p-6">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          <Card className="p-6">
+          <Card className="p-6 glass-card hover-lift relative z-10">
             <h3 className="text-2xl font-semibold mb-6 flex items-center">
               <Microscope className="w-6 h-6 mr-2 text-teal-700" />
               Pending Lab Requests
@@ -121,7 +121,7 @@ const LabDashboard = () => {
             </div>
           </Card>
 
-          <Card className="p-6">
+          <Card className="p-6 glass-card hover-lift relative z-10">
             {selectedRequest ? (
               <div data-testid="result-form">
                 <h3 className="text-2xl font-semibold mb-6">Submit Lab Result</h3>
