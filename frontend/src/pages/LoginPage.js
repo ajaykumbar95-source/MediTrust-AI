@@ -9,6 +9,9 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '../components/ui/tabs'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '../components/ui/select';
 import { toast } from 'sonner';
 import { Activity } from 'lucide-react';
+import AnimatedBackground from '../components/AnimatedBackground';
+import GradientOrbs from '../components/GradientOrbs';
+import GridBackground from '../components/GridBackground';
 
 const LoginPage = () => {
   const [loginData, setLoginData] = useState({ email: '', password: '' });
