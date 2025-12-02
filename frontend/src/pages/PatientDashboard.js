@@ -273,7 +273,7 @@ const PatientDashboard = () => {
             </Card>
 
             <div className="md:col-span-3 space-y-4">
-              <Card className="p-6">
+              <Card className="p-6 glass-card hover-lift relative z-10">
                 <h3 className="font-semibold mb-3">Triage Score</h3>
                 <Badge
                   data-testid="triage-score-badge"
