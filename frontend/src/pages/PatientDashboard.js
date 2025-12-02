@@ -10,6 +10,8 @@ import { ScrollArea } from '../components/ui/scroll-area';
 import { toast } from 'sonner';
 import { LogOut, MessageSquare, FileText, QrCode, Droplet, Activity, Pill, Send } from 'lucide-react';
 import QRCode from 'react-qr-code';
+import GradientOrbs from '../components/GradientOrbs';
+import GridBackground from '../components/GridBackground';
 
 const PatientDashboard = () => {
   const { user, logout } = useAuth();
