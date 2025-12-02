@@ -1,0 +1,189 @@
+{
+  "typography": {
+    "font_family": {
+      "headings": "Manrope, sans-serif",
+      "body": "Inter, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "scale": {
+      "h1": "text-4xl md:text-5xl font-bold tracking-tight",
+      "h2": "text-3xl md:text-4xl font-semibold tracking-tight",
+      "h3": "text-2xl font-semibold tracking-tight",
+      "h4": "text-xl font-medium",
+      "body_large": "text-lg leading-relaxed",
+      "body_default": "text-base leading-relaxed",
+      "caption": "text-sm text-muted-foreground",
+      "tiny": "text-xs font-medium uppercase tracking-wider"
+    },
+    "rules": [
+      "Use Manrope for all headings (h1-h4).",
+      "Use Inter for all body text, inputs, and data tables.",
+      "Use JetBrains Mono for medical codes (e.g., ICD-10) or ID numbers.",
+      "Headings must have tight tracking (-0.02em).",
+      "Body text should have relaxed leading (1.6) for readability."
+    ]
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "DEFAULT": "#0F766E",
+        "foreground": "#FFFFFF",
+        "hover": "#115E59",
+        "description": "Deep Teal - Trust, Professionalism, Surgery"
+      },
+      "secondary": {
+        "DEFAULT": "#F0FDFA",
+        "foreground": "#0F766E",
+        "description": "Mint Whisper - Backgrounds, Soft Highlights"
+      },
+      "accent": {
+        "DEFAULT": "#0EA5E9",
+        "foreground": "#FFFFFF",
+        "description": "Sky Blue - Information, Active States"
+      },
+      "destructive": {
+        "DEFAULT": "#EF4444",
+        "foreground": "#FFFFFF",
+        "description": "Heartbeat Red - Emergency, Errors, Critical Alerts"
+      },
+      "background": {
+        "app": "#F8FAFC",
+        "card": "#FFFFFF",
+        "sidebar": "#FFFFFF"
+      },
+      "text": {
+        "primary": "#0F172A",
+        "secondary": "#64748B",
+        "muted": "#94A3B8"
+      }
+    },
+    "gradients": {
+      "hero": "bg-gradient-to-br from-teal-50 to-white",
+      "active_card": "bg-gradient-to-r from-teal-500/5 to-transparent"
+    },
+    "rules": [
+      "NEVER use pure black (#000000). Use Slate-900 (#0F172A) instead.",
+      "Primary color is for main CTAs only.",
+      "Use 'Heartbeat Red' sparingly - only for true emergencies or destructive actions.",
+      "Backgrounds should be mostly white or very pale slate/mint to maintain a sterile, clean look."
+    ]
+  },
+  "layout": {
+    "grid_systems": {
+      "dashboard_control_room": {
+        "className": "grid grid-cols-1 md:grid-cols-12 gap-6 p-6",
+        "description": "Dense grid for Doctor/Admin dashboards.",
+        "rules": [
+          "Sidebar: col-span-2 (hidden on mobile)",
+          "Main Content: col-span-10",
+          "Widgets: col-span-4 (3 per row) or col-span-3 (4 per row)"
+        ]
+      },
+      "patient_tetris": {
+        "className": "grid grid-cols-1 md:grid-cols-8 gap-8 p-8 max-w-7xl mx-auto",
+        "description": "Asymmetric grid for Patient landing.",
+        "rules": [
+          "Hero/Chat: col-span-full md:col-span-5 row-span-2",
+          "Quick Actions: col-span-full md:col-span-3 row-span-1",
+          "Status Card: col-span-full md:col-span-3 row-span-1"
+        ]
+      }
+    },
+    "spacing": {
+      "container_padding": "p-6 md:p-12",
+      "section_gap": "gap-8 md:gap-12",
+      "internal_card_padding": "p-6"
+    },
+    "z_index": {
+      "modal": "z-50",
+      "header": "z-40",
+      "dropdown": "z-30",
+      "content": "z-10"
+    }
+  },
+  "components": {
+    "cards": {
+      "default": "bg-white border border-slate-100 shadow-sm rounded-xl hover:shadow-md transition-all duration-200",
+      "interactive": "group relative overflow-hidden bg-white border border-slate-200 rounded-xl hover:border-teal-500/50 transition-colors",
+      "glass": "bg-white/80 backdrop-blur-md border border-white/20 shadow-lg"
+    },
+    "buttons": {
+      "primary": "bg-teal-700 text-white hover:bg-teal-800 rounded-full px-6 py-2.5 font-medium shadow-sm transition-transform active:scale-95",
+      "secondary": "bg-teal-50 text-teal-700 hover:bg-teal-100 rounded-full px-6 py-2.5 font-medium transition-colors",
+      "outline": "border-2 border-slate-200 text-slate-700 hover:border-teal-600 hover:text-teal-700 rounded-full px-6 py-2.5 font-medium bg-transparent",
+      "ghost": "text-slate-600 hover:text-teal-700 hover:bg-teal-50/50 rounded-lg px-4 py-2"
+    },
+    "inputs": {
+      "default": "h-12 rounded-lg border-slate-200 bg-slate-50/50 focus:bg-white focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 transition-all",
+      "chat": "h-14 rounded-2xl border-slate-200 bg-white shadow-sm focus:border-teal-500 focus:ring-0 text-lg"
+    },
+    "status_badges": {
+      "success": "bg-emerald-100 text-emerald-700 px-2.5 py-0.5 rounded-full text-xs font-semibold",
+      "warning": "bg-amber-100 text-amber-700 px-2.5 py-0.5 rounded-full text-xs font-semibold",
+      "error": "bg-red-100 text-red-700 px-2.5 py-0.5 rounded-full text-xs font-semibold",
+      "neutral": "bg-slate-100 text-slate-700 px-2.5 py-0.5 rounded-full text-xs font-semibold"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": {
+      "header": "bg-white/80 backdrop-blur-xl border-b border-slate-200/50 sticky top-0 z-40",
+      "overlay": "bg-slate-900/20 backdrop-blur-sm"
+    },
+    "shadows": {
+      "soft": "shadow-[0_2px_8px_rgba(15,23,42,0.04)]",
+      "float": "shadow-[0_8px_24px_rgba(15,23,42,0.08)]"
+    },
+    "borders": {
+      "subtle": "border border-slate-100",
+      "active": "border border-teal-500/30"
+    }
+  },
+  "motion": {
+    "transitions": {
+      "default": "transition-all duration-200 ease-out",
+      "slow": "transition-all duration-500 ease-in-out"
+    },
+    "animations": {
+      "fade_in": "animate-in fade-in duration-500",
+      "slide_up": "animate-in slide-in-from-bottom-4 fade-in duration-500",
+      "pulse_slow": "animate-pulse duration-[3000ms]"
+    },
+    "micro_interactions": {
+      "hover_lift": "hover:-translate-y-1 hover:shadow-md transition-transform duration-200",
+      "button_press": "active:scale-95 transition-transform duration-75"
+    }
+  },
+  "images": {
+    "doctor_consultation": {
+      "url": "https://images.unsplash.com/photo-1758691462749-a95ce1bd7f96?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwxfHxkb2N0b3IlMjBjb25zdWx0YXRpb24lMjBtb2Rlcm4lMjBjbGluaWN8ZW58MHx8fHwxNzY0Njg4MTI0fDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Doctor consulting patient via video call",
+      "category": "hero"
+    },
+    "medical_lab": {
+      "url": "https://images.unsplash.com/photo-1631556760585-2e846196d5a9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHwxfHxtZWRpY2FsJTIwbGFib3JhdG9yeSUyMG1pY3Jvc2NvcGUlMjByZXNlYXJjaHxlbnwwfHx8fDE3NjQ2ODgxMjZ8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Scientist looking through microscope",
+      "category": "lab_dashboard"
+    },
+    "ambulance_night": {
+      "url": "https://images.unsplash.com/photo-1762805080882-84c2d3855963?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwxfHxhbWJ1bGFuY2UlMjBlbWVyZ2VuY3klMjB2ZWhpY2xlJTIwbmlnaHR8ZW58MHx8fHwxNzY0Njg4MTI3fDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Ambulance with flashing lights at night",
+      "category": "ambulance_dashboard"
+    },
+    "happy_patient": {
+      "url": "https://images.unsplash.com/photo-1635919369557-abd7a91ed520?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHw0fHxoYXBweSUyMHBhdGllbnQlMjBoZWFsdGhjYXJlJTIwcmVjb3Zlcnl8ZW58MHx8fHwxNzY0Njg4MTI4fDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Happy patient recovery",
+      "category": "testimonials"
+    }
+  },
+  "universal_guidelines": [
+    "Design for Trust: Every element must look professional and stable. No quirky animations.",
+    "Accessibility First: Ensure high contrast for text. Use clear, large fonts for elderly patients.",
+    "Mobile Priority: The Patient and Ambulance dashboards MUST be perfect on mobile.",
+    "Data Density: Doctor and Lab dashboards should show more data per screen (Control Room density).",
+    "Visual Hierarchy: Use size and weight, not just color, to denote importance.",
+    "No Dead Ends: Every empty state must have a clear call to action (e.g., 'No reports found. Schedule a test?').",
+    "Use 'sonner' for all toast notifications.",
+    "Use 'lucide-react' for icons."
+  ],
+  "instructions_to_main_agent": "Follow these guidelines strictly. Use the provided image URLs for their respective sections. Implement the 'Clinical Zen' aesthetic using the specified Tailwind classes. Ensure all interactive elements have data-testid attributes."
+}
