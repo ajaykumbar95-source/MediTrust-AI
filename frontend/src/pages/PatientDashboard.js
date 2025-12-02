@@ -289,7 +289,7 @@ const PatientDashboard = () => {
                 </Badge>
               </Card>
 
-              <Card className="p-6">
+              <Card className="p-6 glass-card hover-lift relative z-10">
                 <h3 className="font-semibold mb-3">Quick Actions</h3>
                 <Button
                   onClick={handleGenerateReport}
@@ -309,7 +309,7 @@ const PatientDashboard = () => {
         {activeTab === 'reports' && (
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
             <div className="lg:col-span-1">
-              <Card className="p-6">
+              <Card className="p-6 glass-card hover-lift relative z-10">
                 <h3 className="font-semibold mb-4">My Reports</h3>
                 <div className="space-y-2">
                   {myReports.length === 0 && (
@@ -390,14 +390,14 @@ const PatientDashboard = () => {
 
         {/* Prescriptions Tab */}
         {activeTab === 'prescriptions' && (
-          <Card className="p-6">
+          <Card className="p-6 glass-card hover-lift relative z-10">
             <h3 className="text-2xl font-semibold mb-6">My Prescriptions</h3>
             {myPrescriptions.length === 0 && (
               <p className="text-center text-slate-500 py-12">No prescriptions yet</p>
             )}
             <div className="space-y-4">
               {myPrescriptions.map((prescription) => (
-                <Card key={prescription.id} className="p-4 border" data-testid={`prescription-${prescription.id}`}>
+                <Card key={prescription.id} className="p-4 border glass-card hover-lift relative z-10" data-testid={`prescription-${prescription.id}`}>
                   <h4 className="font-semibold mb-2">{prescription.diagnosis}</h4>
                   <p className="text-sm text-slate-500 mb-3">
                     {new Date(prescription.created_at).toLocaleDateString()}
@@ -420,7 +420,7 @@ const PatientDashboard = () => {
 
         {/* Blood Bank Tab */}
         {activeTab === 'blood-bank' && (
-          <Card className="p-6">
+          <Card className="p-6 glass-card hover-lift relative z-10">
             <h3 className="text-2xl font-semibold mb-6">Blood Bank Availability</h3>
             <div className="flex gap-2 mb-6">
               <Input
