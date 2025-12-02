@@ -10,6 +10,8 @@ import { toast } from 'sonner';
 import { LogOut, FileText, QrCode, FlaskConical, Pill, Activity } from 'lucide-react';
 import { Html5Qrcode } from 'html5-qrcode';
 import QRCode from 'react-qr-code';
+import GradientOrbs from '../components/GradientOrbs';
+import GridBackground from '../components/GridBackground';
 
 const DoctorDashboard = () => {
   const { user, logout } = useAuth();
@@ -109,9 +111,11 @@ const DoctorDashboard = () => {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50">
+    <div className="min-h-screen relative" style={{ background: 'linear-gradient(135deg, #f8fafc 0%, #f0fdfa 50%, #e0f2fe 100%)' }}>
+      <GridBackground />
+      <GradientOrbs />
       {/* Header */}
-      <header className="bg-white/80 backdrop-blur-xl border-b border-slate-200/50 sticky top-0 z-40">
+      <header className="bg-white/80 backdrop-blur-xl border-b border-slate-200/50 sticky top-0 z-40 relative">
         <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <Activity className="w-8 h-8 text-teal-700" />
