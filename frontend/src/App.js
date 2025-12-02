@@ -62,51 +62,51 @@ function App() {
           <Route path="/login" element={<LoginPage />} />
           <Route
             path="/"
-            element=(
+            element={
               <ProtectedRoute>
                 <DashboardRouter />
               </ProtectedRoute>
-            )
+            }
           />
           <Route
             path="/patient/*"
-            element=(
+            element={
               <ProtectedRoute allowedRoles={['patient']}>
                 <PatientDashboard />
               </ProtectedRoute>
-            )
+            }
           />
           <Route
             path="/doctor/*"
-            element=(
+            element={
               <ProtectedRoute allowedRoles={['doctor']}>
                 <DoctorDashboard />
               </ProtectedRoute>
-            )
+            }
           />
           <Route
             path="/lab/*"
-            element=(
+            element={
               <ProtectedRoute allowedRoles={['lab']}>
                 <LabDashboard />
               </ProtectedRoute>
-            )
+            }
           />
           <Route
             path="/ambulance/*"
-            element=(
+            element={
               <ProtectedRoute allowedRoles={['ambulance']}>
                 <AmbulanceDashboard />
               </ProtectedRoute>
-            )
+            }
           />
           <Route
             path="/admin/*"
-            element=(
+            element={
               <ProtectedRoute allowedRoles={['admin']}>
                 <AdminDashboard />
               </ProtectedRoute>
-            )
+            }
           />
         </Routes>
         <Toaster position="top-right" />
